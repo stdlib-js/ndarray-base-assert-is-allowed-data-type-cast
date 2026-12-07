@@ -45,13 +45,13 @@
     "@stdlib/ndarray-base-dtype-resolve-str": "^0.3.1",
     "@stdlib/ndarray-casting-modes": "^0.2.3",
     "@stdlib/ndarray-dtypes": "^0.4.1",
-    "@stdlib/types": "^0.5.1",
+    "@stdlib/types": "^0.6.0",
     "@stdlib/utils-library-manifest": "^0.2.4"
   },
   "devDependencies": {
     "@stdlib/array-base-n-cartesian-product": "^0.2.3",
     "@stdlib/assert-is-boolean": "^0.2.3",
-    "@stdlib/console-log-each-map": "^0.1.1",
+    "@stdlib/console-log-each-map": "^0.1.2",
     "@stdlib/dstructs-struct": "^0.1.1",
     "@stdlib/ndarray-base-dtype-str2enum": "^0.2.3",
     "@stdlib/ndarray-base-dtype-strings": "^0.1.1",
